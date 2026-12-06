@@ -11,6 +11,8 @@
 
 Loruv Dynamic Navigation is a lightweight WordPress plugin that automatically synchronizes category hierarchies with selected block-based navigation menus. It generates nested submenus at render time without permanently modifying the saved navigation menu.
 
+![Loruv Dynamic Navigation SS](assets/en.png)
+
 ### Features
 
 - Automatic category tree and multi-level submenus
@@ -55,6 +57,8 @@ The plugin is licensed under GPL-2.0-or-later. See [LICENSE](LICENSE).
 ## Türkçe
 
 Loruv Dynamic Navigation, WordPress kategori ağacını seçilen blok tabanlı gezinme menülerine otomatik olarak aktaran hafif bir eklentidir. Kayıtlı menü içeriğini kalıcı olarak değiştirmeden, sayfa oluşturulurken çok seviyeli alt menüler üretir.
+
+![Loruv Dynamic Navigation SS](assets/tr.png)
 
 ### Özellikler
 
